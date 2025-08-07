@@ -13,7 +13,7 @@ const ListBlog = () => {
     try {
       const token = localStorage.getItem('token'); 
 
-             const { data } = await axios.get(`${baseURL}/api/admin/blogs?company=QuoreB2B`, {
+             const { data } = await axios.get(`${baseURL}/api/admin/blogs?company=Compare Bazar`, {
          headers: {
            Authorization: `Bearer ${token}`,
          },

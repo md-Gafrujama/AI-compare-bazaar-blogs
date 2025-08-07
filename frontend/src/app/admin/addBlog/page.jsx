@@ -25,7 +25,7 @@ const [isPublished, setIsPublished] = useState(false);
     category: 'ABM',
     author: 'Alex Bennett',
     authorImg: '/author_img.png',
-    company: 'QuoreB2B',
+    company: 'Compare Bazar',
   })
 
   useEffect(() => {
